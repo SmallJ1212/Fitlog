@@ -1,0 +1,2519 @@
+﻿{
+    "replaceSameDate":  true,
+    "plans":  [
+                  {
+                      "exercises":  [
+                                        {
+                                            "sets":  4,
+                                            "reps":  15,
+                                            "note":  "配重块 4 块",
+                                            "exerciseName":  "蝴蝶机夹胸"
+                                        },
+                                        {
+                                            "sets":  4,
+                                            "reps":  12,
+                                            "note":  "配重块 5 块",
+                                            "exerciseName":  "绳索下压"
+                                        },
+                                        {
+                                            "sets":  4,
+                                            "weight":  5,
+                                            "reps":  15,
+                                            "exerciseName":  "哑铃侧平举"
+                                        },
+                                        {
+                                            "sets":  2,
+                                            "weight":  12.5,
+                                            "reps":  10,
+                                            "note":  "单边",
+                                            "exerciseName":  "哑铃推肩"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "weight":  10,
+                                            "reps":  12,
+                                            "note":  "单边",
+                                            "exerciseName":  "坐姿推胸"
+                                        }
+                                    ],
+                      "name":  "推日",
+                      "note":  "胸部、肩部、肱三头肌"
+                  },
+                  {
+                      "exercises":  [
+                                        {
+                                            "sets":  3,
+                                            "weight":  25,
+                                            "reps":  12,
+                                            "exerciseName":  "高位下拉"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "reps":  12,
+                                            "note":  "配重块 5 块",
+                                            "exerciseName":  "坐姿划船"
+                                        },
+                                        {
+                                            "sets":  2,
+                                            "weight":  15,
+                                            "reps":  12,
+                                            "exerciseName":  "上斜凳胸托哑铃划船"
+                                        },
+                                        {
+                                            "sets":  2,
+                                            "weight":  10,
+                                            "reps":  12,
+                                            "exerciseName":  "哑铃弯举"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "reps":  12,
+                                            "note":  "配重块 3 块",
+                                            "exerciseName":  "反向蝴蝶机"
+                                        }
+                                    ],
+                      "name":  "拉日",
+                      "note":  "背部、肱二头肌、肩后束"
+                  },
+                  {
+                      "exercises":  [
+                                        {
+                                            "sets":  3,
+                                            "weight":  25,
+                                            "reps":  15,
+                                            "exerciseName":  "哈克蹲"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "weight":  25,
+                                            "reps":  15,
+                                            "exerciseName":  "坐姿腿举机"
+                                        },
+                                        {
+                                            "sets":  2,
+                                            "reps":  12,
+                                            "note":  "配重块 4 块",
+                                            "exerciseName":  "坐姿腿弯举"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "weight":  45,
+                                            "reps":  15,
+                                            "exerciseName":  "阔腿"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "weight":  45,
+                                            "reps":  12,
+                                            "exerciseName":  "夹腿"
+                                        },
+                                        {
+                                            "sets":  2,
+                                            "weight":  20,
+                                            "reps":  20,
+                                            "exerciseName":  "提踵"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "reps":  15,
+                                            "exerciseName":  "仰卧起坐"
+                                        },
+                                        {
+                                            "sets":  3,
+                                            "reps":  0,
+                                            "note":  "60 秒/组",
+                                            "exerciseName":  "平板支撑"
+                                        }
+                                    ],
+                      "name":  "腿部",
+                      "note":  "股四头肌、腘绳肌、臀部、小腿"
+                  }
+              ],
+    "week":  [
+                 {
+                     "dayOfWeek":  1
+                 },
+                 {
+                     "dayOfWeek":  2,
+                     "planName":  "拉日"
+                 },
+                 {
+                     "dayOfWeek":  3,
+                     "cardioType":  "incline",
+                     "cardioNote":  "爬坡 30 分钟"
+                 },
+                 {
+                     "dayOfWeek":  4,
+                     "planName":  "推日"
+                 },
+                 {
+                     "dayOfWeek":  5,
+                     "cardioType":  "incline",
+                     "cardioNote":  "爬坡 30 分钟"
+                 },
+                 {
+                     "dayOfWeek":  6,
+                     "planName":  "腿部"
+                 },
+                 {
+                     "dayOfWeek":  7,
+                     "cardioType":  "incline",
+                     "cardioNote":  "爬坡 30 分钟"
+                 }
+             ],
+    "sessions":  [
+                     {
+                         "date":  "2026-10-17",
+                         "note":  "原始记录 10.17",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-10-20",
+                         "note":  "原始记录 10.20",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-10-22",
+                         "note":  "原始记录 10.22",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿腿举机",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哈克蹲",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿腿弯举",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "提踵",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  20,
+                                                            "weight":  20,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  20,
+                                                            "weight":  20,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃罗马尼亚硬拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "平板支撑",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "腿部"
+                     },
+                     {
+                         "date":  "2026-10-24",
+                         "note":  "原始记录 10.24",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  30,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-10-27",
+                         "note":  "原始记录 10.27",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-10-29",
+                         "note":  "原始记录 10.29",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿腿举机",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿腿弯举",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哈克蹲",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "阔腿",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "夹腿",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "平板支撑",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "仰卧起坐",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "腿部"
+                     },
+                     {
+                         "date":  "2026-11-03",
+                         "note":  "原始记录 11.3",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-11-05",
+                         "note":  "原始记录 11.5",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-11-07",
+                         "note":  "原始记录 11.7",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "哈克蹲",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿腿弯举",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿腿举机",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "阔腿",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "夹腿",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "仰卧起坐",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "平板支撑",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "durationSec":  60,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "腿部"
+                     },
+                     {
+                         "date":  "2026-11-10",
+                         "note":  "原始记录 11.10",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-11-13",
+                         "note":  "原始记录 11.13",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-11-17",
+                         "note":  "原始记录 11.17",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-11-19",
+                         "note":  "原始记录 11.19",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-11-21",
+                         "note":  "原始记录 11.21",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "哈克蹲",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿腿弯举",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿腿举机",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "阔腿",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "夹腿",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  45,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "仰卧起坐",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "腿部"
+                     },
+                     {
+                         "date":  "2026-11-24",
+                         "note":  "原始记录 11.24",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-11-26",
+                         "note":  "原始记录 11.26",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-12-01",
+                         "note":  "原始记录 12.1",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-12-04",
+                         "note":  "原始记录 12.4",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     },
+                     {
+                         "date":  "2026-12-08",
+                         "note":  "原始记录 12.8",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "绳索下压",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃侧平举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃推肩",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  10,
+                                                            "weight":  12.5,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "蝴蝶机夹胸",
+                                           "note":  "配重块 4 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  15,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "坐姿推胸",
+                                           "note":  "单边",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "推日"
+                     },
+                     {
+                         "date":  "2026-12-10",
+                         "note":  "原始记录 12.10",
+                         "items":  [
+                                       {
+                                           "exerciseName":  "坐姿划船",
+                                           "note":  "配重块 5 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "反向蝴蝶机",
+                                           "note":  "配重块 3 块",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  null,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "哑铃弯举",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  10,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "高位下拉",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  25,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       },
+                                       {
+                                           "exerciseName":  "上斜凳胸托哑铃划船",
+                                           "note":  "",
+                                           "sets":  [
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        },
+                                                        {
+                                                            "reps":  12,
+                                                            "weight":  15,
+                                                            "completed":  true
+                                                        }
+                                                    ]
+                                       }
+                                   ],
+                         "planName":  "拉日"
+                     }
+                 ],
+    "cardio":  [
+
+               ],
+    "customExercises":  [
+                            {
+                                "id":  "custom-18434a93-9802-4d19-8840-dbe5f97cc0da",
+                                "name":  "上斜凳胸托哑铃划船",
+                                "bodyPart":  "back",
+                                "equipment":  "dumbbell",
+                                "category":  "strength"
+                            },
+                            {
+                                "id":  "custom-2ea927b2-10df-4ba1-88b4-41a2e563220b",
+                                "name":  "反向蝴蝶机",
+                                "bodyPart":  "shoulders",
+                                "equipment":  "leverage machine",
+                                "category":  "strength"
+                            },
+                            {
+                                "id":  "custom-bfd9d92a-0265-43ef-bfc6-dca2be0be90f",
+                                "name":  "哈克蹲",
+                                "bodyPart":  "upper legs",
+                                "equipment":  "leverage machine",
+                                "category":  "strength"
+                            },
+                            {
+                                "id":  "custom-1ae6ebb8-4e10-4b8f-bb3d-c501e1115611",
+                                "name":  "坐姿腿举机",
+                                "bodyPart":  "upper legs",
+                                "equipment":  "leverage machine",
+                                "category":  "strength"
+                            },
+                            {
+                                "id":  "custom-560fe795-670b-4f49-9d21-a64b4abb5417",
+                                "name":  "夹腿",
+                                "bodyPart":  "upper legs",
+                                "equipment":  "leverage machine",
+                                "category":  "strength"
+                            },
+                            {
+                                "id":  "custom-7e47537a-ef68-4b41-a9f2-e08848e944a5",
+                                "name":  "阔腿",
+                                "bodyPart":  "upper legs",
+                                "equipment":  "leverage machine",
+                                "category":  "strength"
+                            }
+                        ]
+}
